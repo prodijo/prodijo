@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Jorma
 
-<!--
-**prodijo/prodijo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Independent Software Developer
 
-Here are some ideas to get you started:
+I develop Windows desktop applications and software solutions with experience in multiple programming languages and development environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+
+**WiFi Security Scanner**
+A Windows application for wireless network monitoring, signal analysis and Wi-Fi troubleshooting.
+
+**Certum Code Signing Manager**
+A Windows application for digital code signing, certificate management and Authenticode verification.
+
+### Programming Languages
+
+- C
+- C#
+- Pascal / Delphi
+- PHP
+- Python
+- JavaScript
+- SQL
+
+### Technologies & Tools
+
+- Windows API / Win32 API
+- Microsoft Visual Studio
+- Windows SDK
+- MariaDB / SQLite
+- Networking and Wi-Fi technologies
+- Authenticode and code signing
+- Git / GitHub
+
+Based in Finland.
